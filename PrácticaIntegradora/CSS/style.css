@@ -1,0 +1,259 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: sans-serif;
+
+}
+
+.nav a {
+    text-decoration: none;
+    margin-left: 10px 0;
+    color:  rgba(0, 0, 0, 0.5);
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    display: block;
+    margin: 10px 0;
+}
+
+nav {
+    padding-left: 45px;
+}
+
+ul {
+    list-style: none;
+}
+
+
+h1 {
+    font-family: raleway;
+    font-size: 10;
+    font-weight: 400;
+
+}
+
+h2 {
+    font-family: sans-serif;
+}
+
+/*HOME*/
+
+.home {
+    background-image: url('../img/home.jpg');
+    background-repeat: no-repeat;
+    background-position: right;
+    background-size: 75%;
+}
+
+.twistinmyreality {
+    font-weight: bolder;
+    font-size: 45px;
+    padding-left: 10px;
+}
+
+#article_timr {
+    margin-top: 160px;
+    background-color: rgba(225, 225, 225, 0.5);
+
+}
+
+#article_ec {
+    padding-top: 140px;
+}
+
+.h2_ec {
+    font-weight: lighter;
+    font-size: 40px;
+    padding-left: 10px;
+
+}
+
+
+.home ul {
+    list-style: none;
+}
+
+.home ul li {
+    margin: 15px 0;
+}
+
+.home ul li a {
+    text-decoration: none;
+    color: grey;
+
+}
+
+
+
+/* ABOUT */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; 
+}
+
+.title_music {
+    margin-top: 70px;
+    font-weight: lighter;
+    font-size: 20px;
+    padding-left: 10px;
+    color: #333333;
+    letter-spacing: 1px;
+}
+
+.p {
+    font-weight: lighter;
+    margin-top: 2%;
+    font-family: 'Lato', Arial, Helvetica, sans-serif;
+    font-weight: 300;       
+    font-style: italic;   
+    color: #009688;
+    padding-left: 10px;
+    background-color: rgba(230, 230, 200, 0.5);
+
+
+}
+
+.text {
+  font-size: 12px;
+  font-weight: 300;
+  font-style: normal;
+  color: #6d6d6d;
+  background: none;
+  margin-top: 4px;
+  color: #009688;
+  background-color: rgba(225, 225, 225, 0.5);
+}
+
+.text2 {
+   color: #009688;
+   background-color: rgba(225, 225, 225, 0.5);
+   margin: 30px 0 30px 0;
+
+}
+
+.separar {
+    display: block
+}
+
+.separar2 {
+    display: block
+}
+
+.body_about {
+    background-image: url(../img/about.jpg);
+    background-position: right;
+    background-size: 75%;
+    background-repeat: no-repeat;
+}
+
+.body_about ul {
+    list-style: none;
+}
+
+.body_about ul li {
+    margin: 15px 0;
+}
+
+.body_about ul li a {
+    text-decoration: none;
+    color: grey;
+
+}
+
+/*MUSIC*/
+.h2_music {
+    font-weight:lighter;
+    font-size: 40px;
+    padding-left: 10px;
+    font-weight: bolder;
+    margin-top: 80px;
+    margin-bottom: 40px;
+    font-family: 'Lato', Arial, Helvetica, sans-serif;
+}
+
+.h3_music {
+    padding-left: 10px;
+}
+
+.img_music {
+    padding-left: 10px;
+}
+
+.lista_music li {
+    margin-left: 15px;
+    margin-top: 13 px;
+    margin-bottom: 13px;
+    list-style: none;
+}
+
+.iframe {
+    width: 920px;
+    height: 560px;
+    border-top-width: 0px;
+    border-bottom-width: 0px;
+    border-left-width: 0px;
+    border-right-width: 0px;
+}
+
+.article_music_p p {
+    padding-left: 10px;
+    line-height: 20px;
+}
+
+.article_music_p {
+    padding-bottom: 20px;
+}
+
+.body_music ul {
+    list-style: none;
+}
+
+.body_music ul li {
+    margin: 15px 0;
+}
+
+.body_music ul li a {
+    text-decoration: none;
+    color: grey;
+
+}
+/*CONTACT*/
+
+.body_contact {
+    margin-left: 10px;
+}
+
+.h1_contact {
+    font-weight:lighter;
+    font-size: 40px;
+    padding-left: 10px;
+    font-weight: bolder;
+    margin-top: 80px;
+    margin-bottom: 40px;
+    font-family: 'Lato', Arial, Helvetica, sans-serif;
+}
+
+.h3_contact {
+    margin-top: 10px;
+}
+.body_contact ul {
+    list-style: none;
+}
+
+.body_contact ul li {
+    margin: 15px 0;
+}
+
+.body_contact ul li a {
+    text-decoration: none;
+    color: grey;
+
+}
+
+.h4_contact {
+    color:#009688;
+    font-weight:lighter;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
